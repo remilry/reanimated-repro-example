@@ -1,0 +1,32 @@
+{
+  "name": "test-next",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "web": "next dev -p 3001",
+    "web:build": "next build",
+    "web:start": "next start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "start": "expo start",
+    "types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "^54.0.0",
+    "expo-status-bar": "~3.0.8",
+    "next": "14.2.14",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-web": "^0.21.0",
+    "react-native-worklets": "^0.8.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@expo/next-adapter": "^6.0.0",
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  }
+}

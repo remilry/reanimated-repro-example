@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.next/
+dist/
+web-build/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+expo-env.d.ts
